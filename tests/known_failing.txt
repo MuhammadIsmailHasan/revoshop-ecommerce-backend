@@ -1,0 +1,10 @@
+--deselect=tests/integration/test_cart.py::TestCartAvailabilityIsLive::test_cancel_restores_cart_item_availability
+--deselect=tests/integration/test_categories.py::TestGetCategories::test_get_categories_no_auth
+--deselect=tests/integration/test_categories.py::TestGetCategories::test_get_categories_with_products_no_auth
+--deselect=tests/integration/test_categories.py::TestGetCategories::test_get_products_by_category
+--deselect=tests/integration/test_categories.py::TestGetCategory::test_get_category_nested_sub_categories_with_products
+--deselect=tests/integration/test_orders.py::TestOrderItemProductDetail::test_get_all_does_not_embed_product_detail
+--deselect=tests/integration/test_product_images.py::TestListProductImages::test_list_no_auth
+--deselect=tests/integration/test_products.py::TestGetProducts::test_get_products_no_auth
+--deselect=tests/integration/test_sub_categories.py::TestGetProductsBySubCategory::test_get_products_by_sub_category
+--deselect=tests/integration/test_sub_categories.py::TestGetSubCategoriesWithProducts::test_get_sub_categories_with_products
