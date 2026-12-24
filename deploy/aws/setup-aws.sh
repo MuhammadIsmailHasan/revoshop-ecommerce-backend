@@ -2,9 +2,9 @@
 set -euo pipefail
 : "${INSTANCE_ID:?set INSTANCE_ID}" "${AWS_REGION:?set AWS_REGION}"
 
-ORG=Revou-FSSE-Jun26
-BACKEND_REPO=module-2-MuhammadIsmailHasan
-FRONTEND_REPO=module-3-MuhammadIsmailHasan
+ORG=MuhammadIsmailHasan
+BACKEND_REPO=revoshop-ecommerce-backend
+FRONTEND_REPO=revoshop-ecommerce-frontend
 ROLE=revoshop-github-deploy
 ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
 PROVIDER="arn:aws:iam::$ACCOUNT:oidc-provider/token.actions.githubusercontent.com"
