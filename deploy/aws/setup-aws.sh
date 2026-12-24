@@ -32,10 +32,10 @@ TRUST=$(cat <<JSON
     "Condition": {
       "StringEquals": { "token.actions.githubusercontent.com:aud": "sts.amazonaws.com" },
       "StringLike": { "token.actions.githubusercontent.com:sub": [
-        "repo:$ORG/$BACKEND_REPO:ref:refs/heads/main",
-        "repo:$ORG@*/$BACKEND_REPO@*:ref:refs/heads/main",
-        "repo:$ORG/$FRONTEND_REPO:ref:refs/heads/main",
-        "repo:$ORG@*/$FRONTEND_REPO@*:ref:refs/heads/main"
+        "repo:$ORG/$BACKEND_REPO:environment:aws-production",
+        "repo:$ORG@*/$BACKEND_REPO@*:environment:aws-production",
+        "repo:$ORG/$FRONTEND_REPO:environment:aws-production",
+        "repo:$ORG@*/$FRONTEND_REPO@*:environment:aws-production"
       ] }
     }
   }]
